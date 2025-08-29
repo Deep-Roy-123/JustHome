@@ -1,0 +1,1164 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JustHome</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      .font-roboto {
+        font-family: "Roboto", sans-serif;
+      }
+    </style>
+
+    <link rel="stylesheet" href="src/output.css" />
+  </head>
+
+  <body class="bg-white font-roboto">
+    <!-- first page -->
+    <header class="w-full max-w-[1920px] mx-auto">
+      <!--background img-->
+      <div
+        style="background-image: url('imgs/element.jpg')"
+        class="min-h-screen bg-cover bg-center flex flex-col p-2 md:p-5 lg:p-10"
+      >
+      <!--Nav bar-->
+        <nav
+          class="w-full max-w-[1840px] max-h-[70px] mx-auto bg-white rounded-full p-2 flex justify-between items-center"
+        >
+          <div class="flex justify-start">
+            <!--Main logo-->
+            <img
+              src="Imgs/logo.svg.png"
+              alt="Main-Logo"
+              class="pl-3 lg:pl-5 h-[43px] w-[150px]"
+            />
+          </div>
+          <div
+            class="hidden md:py-4 md:items-center md:pl-5 lg:pl-25 xl:pl-60 lg:pt-5 md:pt-5 md:flex md:flex-row md:justify-center"
+          >
+          <!--Menu Section-->
+            <ul class="flex items-center justify-center">
+              <li class="flex items-center font-medium">
+                <p>Home</p>
+                <span class="ml-2 mt-1 flex-shrink-0">
+                  <img src="imgs/__after (1).png" alt="dropdown-logo" />
+                </span>
+              </li>
+              <li class="flex items-center font-medium ml-5">
+                <p>Listings</p>
+                <span class="ml-2 mt-1 flex-shrink-0">
+                  <img src="imgs/__after (1).png" alt="dropdown-logo" />
+                </span>
+              </li>
+              <li class="flex items-center font-medium ml-5">
+                <p>Members</p>
+                <span class="ml-2 mt-1 flex-shrink-0">
+                  <img src="imgs/__after (1).png" alt="dropdown-logo" />
+                </span>
+              </li>
+              <li class="flex items-center font-medium ml-5">
+                <p>Blog</p>
+                <span class="ml-2 mt-1 flex-shrink-0">
+                  <img src="imgs/__after (1).png" alt="dropdown-logo" />
+                </span>
+              </li>
+              <li class="flex items-center font-medium ml-5">
+                <p>Pages</p>
+                <span class="ml-2 mt-1 flex-shrink-0">
+                  <img src="imgs/__after (1).png" alt="dropdown-logo" />
+                </span>
+              </li>
+              <li class="font-medium ml-5 md:hidden lg:block">Contact</li>
+            </ul>
+          </div>
+          <div
+            class="flex flex-row ml-3 items-center justify-end py-1 gap-6 xl:gap-6 md:gap-2"
+          >
+            <div class="hidden xl:flex lg:hidden md:hidden">
+              <img
+                src="Imgs/Link.png"
+                alt="call-logo"
+                class="h-5 w-5 lg:ml-1"
+              />
+              <pre class="lg:ml-2 font-bold">+68 685 88666</pre>
+            </div>
+            <img
+              src="imgs/Link (1).png"
+              alt="user_logo"
+              class="w-10 h-10 ml-2"
+            />
+            <button
+              class="hidden md:block md:justify-end md:items-end md:rounded-full text-[15px] md:border-black md:border-2 md:w-[130px] h-[42px] md:font-medium md:bg-white hover:bg-[#1F4B43] hover:text-white transition-colors duration-200 delay-300"
+            >
+              Add Property
+            </button>
+
+            <div class="md:hidden">
+              <!--hamburger logo-->
+              <img
+                src="imgs/download.png"
+                alt="hamburger menu"
+                class="md:hidden rounded-full h-[50px] w-[50px]"
+              />
+            </div>
+          </div>
+        </nav>
+
+        <div>
+          <div
+            class="flex flex-col items-center text-center mt-10 lg:mt-20 xl:mt-30 px-4"
+          >
+            <button
+              class="rounded-full w-[150px] h-[25px] md:w-[170px] md:h-[28px] lg:w-[210px] lg:h-[40px] border border-[#1F4B43] text-[10px] md:text-[13px] font-medium text-[#1F4B43]"
+            >
+              LET US GUIDE YOUR HOME
+            </button>
+            <p
+              class="text-[30px] md:text-[40px] lg:text-[60px] font-medium text-[#1F4B43] mt-3 xl:mt-6"
+            >
+              Believe in finding it
+            </p>
+            <p
+              class="text-[12px] md:text-[16px] font-medium text-[#1F4B43] mt-2 xl:mt-3"
+            >
+              Search properties for sale and to rent in the UK
+            </p>
+
+            <div
+              class="flex items-center justify-between gap-4 bg-white rounded-full w-72 md:w-96 lg:w-[690px] h-[50px] md:h-[65px] lg:h-[70px] mt-5 md:mt-10 px-2"
+            >
+            <!--search btn-->
+              <input
+                type="text"
+                placeholder="Enter Name, Keywords..."
+                class="h-full px-3 lg:px-5 bg-transparent outline-none text-black placeholder-gray-500"
+              />
+              <button
+                class="flex items-center justify-center bg-amber-400 hover:bg-amber-600 h-10 w-10 md:h-[50px] md:w-[50px] rounded-full transition-all duration-200 hover:scale-110 delay-200"
+              >
+                <img
+                  src="imgs/Icon.png"
+                  alt="search-icon"
+                  class="h-5 w-5 transition-transform duration-300 hover:scale-105"
+                />
+              </button>
+            </div>
+
+            <p class="text-[16px] font-medium text-white mt-5 lg:mt-10">
+              What are you looking for?
+            </p>
+          </div>
+
+          <div
+            class="flex flex-wrap gap-2 md:gap-3 justify-center items-center md:mt-2 lg:mt-8 px-2 md:px-4"
+          >
+            <button
+              class="flex justify-center items-center w-[142px] md:w-[148px] h-12 backdrop-blur bg-white/30 rounded-full text-[15px] md:mt-3 md:pr-2 transform hover:scale-115 hover:bg-amber-300 transition duration-300 delay-300"
+            >
+              <img src="imgs/div.type-icon.png" alt="modern-vila-logo" />
+              <p class="ml-2 text-white">Modern Villa</p>
+            </button>
+            <button
+              class="flex justify-center items-center w-[136px] md:w-[148px] h-12 backdrop-blur bg-white/30 rounded-full text-[15px] md:pr-5 md:ml-3 transform hover:scale-115 hover:bg-amber-300 transition duration-300 mt-2 md:mt-5 delay-300"
+            >
+              <img src="imgs/div.type-icon (1).png" alt="modern-vila-logo" />
+              <p class="ml-3 md:ml-2 text-white">Apartment</p>
+            </button>
+            <button
+              class="flex justify-center items-center w-[148px] h-12 backdrop-blur bg-white/30 rounded-full text-[15px] pr-1 md:ml-3 transform hover:scale-115 hover:bg-amber-300 transition duration-300 mt-2 md:mt-5 delay-300"
+            >
+              <img src="imgs/div.type-icon (2).png" alt="modern-vila-logo" />
+              <p class="ml-3 text-white">Town House</p>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="bg-white max-w-[1920px] mx-auto">
+      <!--second section-->
+      <div class="flex flex-col items-center justify-center">
+        <p class="font-medium text-center text-[40px] text-[#1A1A1A] mt-40">
+          Why You Should Work With Us
+        </p>
+        <p class="font-normal text-center text-[17px] text-[#1A1A1A] mt-1">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+        </p>
+      </div>
+      <div
+        class="flex flex-wrap items-center justify-center gap-6 mx-auto max-w-[1400px]"
+      >
+        <div
+          class="flex flex-col items-center text-center mt-10 w-[280px] md:w-[300px] lg:w-[320px] xl:w-[350px]"
+        >
+          <img src="imgs/Icon (3).png" alt="icon-1" class="h-15 w-15" />
+          <p class="font-medium text-[21px]">Wide Range of Properties</p>
+          <p class="h-15 w-[260px] md:w-[280px] lg:w-[300px]">
+            We offer expert legal help for all related property items in Dubai.
+          </p>
+        </div>
+        <div
+          class="flex flex-col items-center text-center mt-10 w-[280px] md:w-[300px] lg:w-[320px] xl:w-[350px]"
+        >
+          <img src="imgs/Icon (1).png" alt="icon-2" />
+          <p class="font-medium text-[21px]">Buy or Rent Homes</p>
+          <p class="h-15 w-[260px] md:w-[280px] lg:w-[300px]">
+            We sell your home at the best market price and very quickly as well.
+          </p>
+        </div>
+        <div
+          class="flex flex-col items-center text-center mt-30 w-[280px] md:w-[300px] lg:w-[320px] xl:w-[350px] pb-20"
+        >
+          <img src="imgs/Icon (2).png" alt="icon-3" />
+          <p class="font-medium text-[21px]">Trusted by Thousands</p>
+          <p class="h-15 w-[260px] md:w-[280px] lg:w-[300px]">
+            We offer you free consultancy to get a loan for your new home.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!--Third section-->
+    <section class="bg-white max-w-[1920px] mx-auto">
+      <div class="pt-20 flex flex-col items-center text-center">
+        <p class="font-medium text-center text-[40px]">Featured Properties</p>
+        <p class="text-[17px] text-center mt-1">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+        </p>
+        <div
+          class="mt-10 flex flex-col justify-center items-center md:flex-row gap-6"
+        >
+          <button
+            class="border-2 border-[#1A1A1A] bg-[#FFF8F6] rounded-full w-35 h-10 font-medium text-[16px] hover:bg-amber-400 transition-colors duration-300 transform hover:scale-105 delay-300"
+          >
+            All Properties
+          </button>
+          <button
+            class="font-medium text-[16px] bg-white rounded-full w-25 h-10  hover:bg-amber-400 transition-colors duration-300 transform delay-300"
+          >
+            For Sale
+          </button>
+          <button
+            class="font-medium text-[16px] bg-white rounded-full w-25 h-10  hover:bg-amber-400 transition-colors duration-300 transform delay-300"
+          >
+            For Rent
+          </button>
+        </div>
+      </div>
+       
+      <!--First poperty-->
+      <div class="flex items-center justify-center">
+        <div class="px-4 py-10 mt-10 bg-white">
+          <div
+            class="flex flex-wrap justify-center gap-8 max-w-[1400px] mx-auto"
+          >
+            <div
+              style="background-image: url('imgs/Link\ →\ p11-500x500.jpg.png')"
+              class="bg-center bg-cover rounded-2xl"
+            >
+              <div
+                class="lg:w-[440px] lg:h-[440px] md:w-[350px] md:h-[350px] w-[280px] h-[280px] flex flex-col justify-between p-4"
+              >
+                <div>
+                  <button
+                    class="text-[13px] font-medium rounded-full bg-[#1F4B43] text-white w-[88px] h-[33px] hover:border-black hover:border duration-200 hover:scale-105"
+                  >
+                    FOR SALE
+                  </button>
+                  <button
+                    class="text-[13px] font-medium rounded-full bg-[#E7C873] w-[92px] h-[33px] hover:border-black hover:border duration-200 hover:scale-105 ml-2"
+                  >
+                    FEATURED
+                  </button>
+                </div>
+                <div
+                  class="bg-white rounded-2xl p-4 shadow-lg h-[140px] w-[250px] md:w-[320px] lg:w-[400px]"
+                >
+                  <p class="font-semibold text-[19px]">Luxury Family Home</p>
+                  <div class="flex items-center gap-2 mt-1">
+                    <img src="Imgs/Icon (4).png" class="w-4 h-4" />
+                    <p class="text-[16px]">1800-1818 79th St</p>
+                  </div>
+                  <div class="flex justify-between items-center mt-2 text-sm">
+                    <p class="font-bold text-[#EB664E] text-[18px]">$395,000</p>
+                    <div class="flex items-center gap-4">
+                      <div class="flex items-center gap-1">
+                        <img src="imgs/Icon (5).png" class="w-4 h-4" /><span
+                          >4</span
+                        >
+                      </div>
+                      <div class="flex items-center gap-1">
+                        <img src="imgs/Icon (6).png" class="w-4 h-4" /><span
+                          >1</span
+                        >
+                      </div>
+                      <div class="flex items-center gap-1">
+                        <img src="imgs/Vector (2).png" class="w-4 h-4" /><span
+                          >400</span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!--second poperty-->
+            <div
+              style="background-image: url('imgs/Link\ →\ p13-500x500.jpg.png')"
+              class="rounded-2xl bg-center bg-cover"
+            >
+              <div
+                class="lg:w-[440px] lg:h-[440px] md:w-[350px] md:h-[350px] w-[280px] h-[280px] flex flex-col justify-between p-4"
+              >
+                <div>
+                  <button
+                    class="text-[13px] font-medium rounded-full bg-[#1F4B43] text-white w-[88px] h-[33px] hover:border-black hover:border duration-200 hover:scale-105"
+                  >
+                    FOR SALE
+                  </button>
+                </div>
+                <div
+                  class="bg-white rounded-2xl p-4 shadow-lg h-[140px] w-[250px] md:w-[320px] lg:w-[400px]"
+                >
+                  <p class="font-semibold text-[19px]">Skyper Pool Apartment</p>
+                  <div class="flex items-center gap-2 mt-1">
+                    <img src="Imgs/Icon (4).png" class="w-4 h-4" />
+                    <p class="text-[16px]">1020 Bloomingdale Ave</p>
+                  </div>
+                  <div class="flex justify-between items-center mt-2 text-sm">
+                    <p class="font-bold text-[#EB664E] text-[18px]">$280,000</p>
+                    <div class="flex items-center gap-4">
+                      <div class="flex items-center gap-1">
+                        <img src="imgs/Icon (5).png" class="w-4 h-4" /><span
+                          >4</span
+                        >
+                      </div>
+                      <div class="flex items-center gap-1">
+                        <img src="imgs/Icon (6).png" class="w-4 h-4" /><span
+                          >2</span
+                        >
+                      </div>
+                      <div class="flex items-center gap-1">
+                        <img src="imgs/Vector (2).png" class="w-4 h-4" /><span
+                          >450</span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!--Third poperty-->
+            <div
+              style="background-image: url('imgs/Link\ →\ p15-500x500.jpg.png')"
+              class="bg-center bg-cover rounded-2xl"
+            >
+              <div
+                class="lg:w-[440px] lg:h-[440px] md:w-[350px] md:h-[350px] w-[280px] h-[280px] flex flex-col justify-between p-4"
+              >
+                <div>
+                  <button
+                    class="text-[13px] font-medium rounded-full bg-[#1F4B43] text-white w-[88px] h-[33px] hover:border-black hover:border duration-200 hover:scale-105"
+                  >
+                    FOR RENT
+                  </button>
+                </div>
+                <div
+                  class="bg-white rounded-2xl p-4 shadow-lg h-[140px] w-[250px] md:w-[320px] lg:w-[400px]"
+                >
+                  <p class="font-semibold text-[19px]">North Dillard Street</p>
+                  <div class="flex items-center gap-2 mt-1">
+                    <img src="Imgs/Icon (4).png" class="w-4 h-4" />
+                    <p class="text-[16px]">4330 Bell Shoals Rd</p>
+                  </div>
+                  <div class="flex justify-between items-center mt-2 text-sm">
+                    <p class="font-bold text-[#EB664E] text-[18px]">
+                      $250/month
+                    </p>
+                    <div class="flex items-center gap-4">
+                      <div class="flex items-center gap-1">
+                        <img src="imgs/Icon (5).png" class="w-4 h-4" /><span
+                          >4</span
+                        >
+                      </div>
+                      <div class="flex items-center gap-1">
+                        <img src="imgs/Icon (6).png" class="w-4 h-4" /><span
+                          >2</span
+                        >
+                      </div>
+                      <div class="flex items-center gap-1">
+                        <img src="imgs/Vector (2).png" class="w-4 h-4" /><span
+                          >400</span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!--Forth poperty-->
+            <div
+              style="background-image: url('imgs/Link\ →\ p16-500x500.jpg.png')"
+              class="rounded-2xl bg-center bg-cover"
+            >
+              <div
+                class="lg:w-[440px] lg:h-[440px] md:w-[350px] md:h-[350px] w-[280px] h-[280px] flex flex-col justify-between p-4"
+              >
+                <div>
+                  <button
+                    class="text-[13px] font-medium rounded-full bg-[#1F4B43] text-white w-[88px] h-[33px] hover:border-black hover:border duration-200 hover:scale-105"
+                  >
+                    FOR SALE
+                  </button>
+                  <button
+                    class="text-[13px] font-medium rounded-full bg-[#E7C873] w-[92px] h-[33px] hover:border-black hover:border duration-200 hover:scale-105 ml-2"
+                  >
+                    FEATURED
+                  </button>
+                </div>
+                <div
+                  class="bg-white rounded-2xl p-4 shadow-lg h-[140px] w-[250px] md:w-[320px] lg:w-[400px]"
+                >
+                  <p class="font-semibold text-[19px]">Eaton Garth Penthouse</p>
+                  <div class="flex items-center gap-2 mt-1">
+                    <img src="Imgs/Icon (4).png" class="w-4 h-4" />
+                    <p class="text-[16px]">7722 18th Ave,Brooklyn</p>
+                  </div>
+                  <div class="flex justify-between items-center mt-2 text-sm">
+                    <p class="font-bold text-[#EB664E] text-[18px]">$180,000</p>
+                    <div class="flex items-center gap-4">
+                      <div class="flex items-center gap-1">
+                        <img src="imgs/Icon (5).png" class="w-4 h-4" /><span
+                          >4</span
+                        >
+                      </div>
+                      <div class="flex items-center gap-1">
+                        <img src="imgs/Icon (6).png" class="w-4 h-4" /><span
+                          >2</span
+                        >
+                      </div>
+                      <div class="flex items-center gap-1">
+                        <img src="imgs/Vector (2).png" class="w-4 h-4" /><span
+                          >450</span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!--Fifth poperty-->
+            <div
+              style="background-image: url('imgs/Link\ →\ p17-500x500.jpg.png')"
+              class="rounded-2xl bg-center bg-cover"
+            >
+              <div
+                class="lg:w-[440px] lg:h-[440px] md:w-[350px] md:h-[350px] w-[280px] h-[280px] flex flex-col justify-between p-4"
+              >
+                <div>
+                  <button
+                    class="text-[13px] font-medium rounded-full bg-[#1F4B43] text-white w-[88px] h-[33px] hover:border-black hover:border duration-200 hover:scale-105"
+                  >
+                    FOR RENT
+                  </button>
+                  <button
+                    class="text-[13px] font-medium rounded-full bg-[#E7C873] w-[92px] h-[33px] ml-2 hover:border-black hover:border duration-200 hover:scale-105"
+                  >
+                    FEATURED
+                  </button>
+                </div>
+                <div
+                  class="bg-white rounded-2xl p-4 shadow-lg h-[140px] w-[250px] md:w-[320px] lg:w-[400px]"
+                >
+                  <p class="font-semibold text-[19px]">
+                    New Apartment Nice View
+                  </p>
+                  <div class="flex items-center gap-2 mt-1">
+                    <img src="Imgs/Icon (4).png" class="w-4 h-4" />
+                    <p class="text-[16px]">42 Avenue O,Brooklyn</p>
+                  </div>
+                  <div class="flex justify-between items-center mt-2 text-sm">
+                    <p class="font-bold text-[#EB664E] text-[18px]">
+                      $850/month
+                    </p>
+                    <div class="flex items-center gap-4">
+                      <div class="flex items-center gap-1">
+                        <img src="imgs/Icon (5).png" class="w-4 h-4" /><span
+                          >4</span
+                        >
+                      </div>
+                      <div class="flex items-center gap-1">
+                        <img src="imgs/Icon (6).png" class="w-4 h-4" /><span
+                          >1</span
+                        >
+                      </div>
+                      <div class="flex items-center gap-1">
+                        <img src="imgs/Vector (2).png" class="w-4 h-4" /><span
+                          >460</span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!--sixth poperty-->
+            <div
+              style="background-image: url('imgs/Link\ →\ p18-500x500.jpg.png')"
+              class="bg-center bg-cover rounded-2xl"
+            >
+              <div
+                class="lg:w-[440px] lg:h-[440px] md:w-[350px] md:h-[350px] w-[280px] h-[280px] flex flex-col justify-between p-4"
+              >
+                <div>
+                  <button
+                    class="text-[13px] font-medium rounded-full bg-[#1F4B43] text-white w-[88px] h-[33px] hover:border-black hover:border duration-200 hover:scale-105"
+                  >
+                    FOR SALE
+                  </button>
+                  <button
+                    class="text-[13px] font-medium rounded-full ml-2 bg-[#E7C873] w-[92px] h-[33px] hover:border-black hover:border duration-200 hover:scale-105"
+                  >
+                    FEATURED
+                  </button>
+                </div>
+                <div
+                  class="bg-white rounded-2xl p-4 shadow-lg h-[140px] w-[250px] md:w-[320px] lg:w-[400px]"
+                >
+                  <p class="font-semibold text-[19px]">
+                    Diamond Manor Apartment
+                  </p>
+                  <div class="flex items-center gap-2 mt-1">
+                    <img src="Imgs/Icon (4).png" class="w-4 h-4" />
+                    <p class="text-[16px]">7802 20th Ave,Brooklyn</p>
+                  </div>
+                  <div class="flex justify-between items-center mt-2 text-sm">
+                    <p class="font-bold text-[#EB664E] text-[18px]">$259,000</p>
+                    <div class="flex items-center gap-4">
+                      <div class="flex items-center gap-1">
+                        <img src="imgs/Icon (5).png" class="w-4 h-4" /><span
+                          >4</span
+                        >
+                      </div>
+                      <div class="flex items-center gap-1">
+                        <img src="imgs/Icon (6).png" class="w-4 h-4" /><span
+                          >2</span
+                        >
+                      </div>
+                      <div class="flex items-center gap-1">
+                        <img src="imgs/Vector (2).png" class="w-4 h-4" /><span
+                          >500</span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!--button section-->
+      <div class="flex flex-col items-center justify-center mt-10">
+        <button
+          class="bg-[#E7C873] rounded-full w-[180px] h-[54px] font-medium text-[15px] hover:bg-[#c2ac6b] duration-200 delay-300 hover:border-2  hover:border-black"
+        >
+          See All Listings →
+        </button>
+      </div>
+    </section>
+
+    <!--forth section-->
+    <section
+      class="px-4 py-6 flex flex-col mt-30 justify-center items-center max-w-[1920px] mx-auto bg-[#F6F6F6]"
+    >
+      <div class="flex flex-col items-center text-center mt-25">
+        <p class="font-medium text-[40px]">Find Properties in These Cities</p>
+        <p class="text-[17px]">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+        </p>
+      </div>
+
+      <div
+        class="flex flex-wrap justify-center gap-[20px] mt-10 px-5 md:px-10 max-w-[1830px]"
+      >
+        <!--1st property-->
+        <div
+          style="background-image: url('imgs/h22.jpg.png')"
+          class="w-[250px] h-[320px] md:w-[240px] md:h-[320px] xl:w-[230px] xl:h-[290px] rounded-xl p-4 bg-cover bg-center shadow-xl bg-blend-darken bg-black/30 mt-3"
+        >
+          <p class="text-lg font-semibold text-white">Chicago</p>
+          <p class="text-sm text-white">2 Properties</p>
+        </div>
+
+        <!--2nd property-->
+        <div
+          style="background-image: url('imgs/h23.jpg.png')"
+          class="w-[250px] h-[320px] md:w-[240px] md:h-[320px] xl:w-[230px] xl:h-[290px] bg-cover bg-center rounded-xl p-4 shadow-xl bg-blend-darken bg-black/30 mt-3"
+        >
+          <p class="text-lg font-semibold text-white">Los Angeles</p>
+          <p class="text-sm text-white">1 Property</p>
+        </div>
+
+        <!--3rd property-->
+        <div
+          style="background-image: url('imgs/h24.jpg.png')"
+          class="w-[250px] h-[320px] md:w-[240px] md:h-[320px] xl:w-[230px] xl:h-[290px] rounded-xl p-4 bg-cover bg-center shadow-xl bg-blend-darken bg-black/30 mt-3"
+        >
+          <p class="text-lg font-semibold text-white">Miami</p>
+          <p class="text-sm text-white">2 Properties</p>
+        </div>
+
+        <!--4th property-->
+        <div
+          style="background-image: url('imgs/h25.jpg.png')"
+          class="w-[250px] h-[320px] md:w-[240px] md:h-[320px] xl:w-[230px] xl:h-[290px] rounded-xl p-4 bg-cover bg-center shadow-xl bg-blend-darken bg-black/30 mt-3"
+        >
+          <p class="text-lg font-semibold text-white">Florida</p>
+          <p class="text-sm text-white">3 Properties</p>
+        </div>
+
+        <!--5th property-->
+        <div
+          style="background-image: url('imgs/h21.jpg.png')"
+          class="w-[250px] h-[320px] md:w-[240px] md:h-[320px] xl:w-[230px] xl:h-[290px] rounded-xl p-4 bg-cover bg-center shadow-xl bg-blend-darken bg-black/30 mt-3"
+        >
+          <p class="text-lg font-semibold text-white">New York</p>
+          <p class="text-sm text-white">8 Properties</p>
+        </div>
+      </div>
+
+      <!--btn section -->
+      <div class="flex justify-center space-x-2 pb-30 pt-10">
+        <div class="h-[30px] w-[30px] border-2 border-[#122223] rounded-full">
+          <div
+            class="w-3 h-3 bg-[#122223] rounded-full flex items-center justify-center mt-2 ml-2"
+          ></div>
+        </div>
+        <div class="w-2 h-2 bg-gray-300 rounded-full mt-3"></div>
+        <div class="w-2 h-2 bg-gray-300 rounded-full mt-3"></div>
+        <div class="w-2 h-2 bg-gray-300 rounded-full mt-3"></div>
+        <div class="w-2 h-2 bg-gray-300 rounded-full mt-3"></div>
+      </div>
+    </section>
+
+    <!--Fifth section-->
+    <section class="flex items-center justify-center max-w-[1920px] mx-auto">
+      <div
+        class="flex flex-col lg:flex-row items-center justify-between lg:gap-16 xl:gap-5 mt-10 md:mt-40 px-5 md:px-10 max-w-[1400px] mx-auto"
+      >
+        <div class="w-full">
+          <img
+            src="imgs/h21.jpg (1).png"
+            alt="colage_img"
+            class="w-[350px] h-[400px] md:w-[600px] md:h-[650px] lg:w-[650px] lg:h-[750px] xl:w-[700px] xl:h-[800px]"
+          />
+        </div>
+
+        <div class="w-full mt-5 md:mt-5 xl:w-[600px]">
+          <div class="flex flex-col items-start justify-center md:text-left">
+            <p class="font-medium text-[32px] lg:text-[40px] md:text-[36px]">
+              How It works?
+            </p>
+            <p class="font-medium text-[32px] lg:text-[40px] md:text-[36px]">
+              Find a perfect home
+            </p>
+            <p class="text-[15px] mt-2 max-w-md">
+              Pellentesque egestas elementum egestas faucibus sem. Velit nunc
+              egestas ut morbi. Leo diam diam.
+            </p>
+          </div>
+
+          <div class="mt-6 space-y-4 flex flex-col justify-center items-start">
+            <div>
+              <div class="flex justify-start gap-3">
+                <img
+                  src="imgs/Group 5.png"
+                  alt="home-icon"
+                  class="w-[46px] h-[46px]"
+                />
+                <p class="font-medium text-[18px]">Find Real Estate</p>
+              </div>
+              <p class="text-[14px] pl-16 max-w-xs">
+                Sumo petentium ut per, at his wisim utinam adipiscing. Est ei
+                graeco
+              </p>
+            </div>
+
+            <div>
+              <div class="flex justify-start gap-3">
+                <img
+                  src="imgs/Group 4.png"
+                  alt="connection-icon"
+                  class="w-[46px] h-[46px]"
+                />
+                <p class="font-medium text-[18px]">Meet Realtor</p>
+              </div>
+              <p class="text-[14px] pl-16 max-w-xs">
+                Sumo petentium ut per, at his wisim utinam adipiscing. Est ei
+                graeco
+              </p>
+            </div>
+
+            <div>
+              <div class="flex justify-start gap-3">
+                <img
+                  src="imgs/Group 1.png"
+                  alt="home-key-icon"
+                  class="w-[46px] h-[46px]"
+                />
+                <p class="font-medium text-[18px]">Take The Keys</p>
+              </div>
+              <p class="text-[14px] pl-16 max-w-xs">
+                Sumo petentium ut per, at his wisim utinam adipiscing. Est ei
+                graeco
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--6th section-->
+    <section class="bg-[#EBEBEB] max-w-[1920px] mx-auto">
+      <div
+        class="flex flex-col justify-center items-center md:flex-row md:justify-center md:gap-30 mt-50 pb-20"
+      >
+        <div class="mt-20 mx-5">
+          <p class="font-medium text-[40px] max-w-110">
+            What our customers are saying us?
+          </p>
+          <p class="text-[16px] max-w-110">
+            Various versions have evolved over the years, sometimes by accident,
+            sometimes on purpose injected humour and the like.
+          </p>
+          <div class="flex justify-items-start gap-15">
+            <div class="flex flex-col">
+              <p class="font-medium text-[26px]">10m+</p>
+              <p class="text-[15px]">Happy People</p>
+            </div>
+            <div class="flex flex-col">
+              <p class="font-medium text-[26px]">4.88</p>
+              <p class="text-[15px]">overall rating</p>
+              <img src="imgs/stars.png.png" alt="5-star" class="w-[78px]" />
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-30 mx-5">
+          <div class="flex justify-between mr-10 max-w-125">
+            <div class="flex gap-4">
+              <img
+                src="imgs/div.avarta.png"
+                alt="avatar-img"
+                class="h-[90px] w-[90px]"
+              />
+              <div class="flex flex-col mt-5">
+                <p class="font-medium text-[19px]">Cameron Williamson</p>
+                <p class="text-[15px]">Designer</p>
+              </div>
+            </div>
+            <img src="imgs/Group.png" alt="cotation logo" class="w-11 h-11" />
+          </div>
+          <p class="font-medium text-[19px] max-w-127 mt-5">
+            Searches for multiplexes, property comparisons, and the loan
+            estimator. Works great. Lorem ipsum dolor sit amet, consectetur
+            adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+            dores.
+          </p>
+          <button
+            class="h-10 w-15 border border-black rounded-2xl font-medium bg-transparent hover:bg-amber-400 duration-200 delay-300 mt-5"
+          >
+            <
+          </button>
+          <button
+            class="h-10 w-15 border border-black rounded-2xl font-medium ml-5 bg-transparent hover:bg-amber-400 duration-200 delay-300 mt-5"
+          >
+            >
+          </button>
+        </div>
+      </div>
+
+      <div class="mx-5">
+        <p class="flex flex-col justify-center items-center mt-10 text-[17px]">
+          Thousands of world's leading companies trust Space
+        </p>
+
+        <!--diff company logo-->
+        <div
+          class="flex flex-wrap items-center justify-center gap-20 mt-10 pb-35"
+        >
+          <img
+            src="imgs/Link → b1.png.png"
+            alt="amazon-logo"
+            class="border-transparent bg-transparent hover:bg-amber-400 duration-200 delay-300 rounded-xl p-2"
+          />
+          <img
+            src="imgs/Link → b2.png (1).png"
+            alt="amda-logo"
+            class="border-transparent bg-transparent hover:bg-red-700 duration-200 delay-300 rounded-xl p-2"
+          />
+          <img
+            src="imgs/Link → b3.png.png"
+            alt="cisco-logo"
+            class="border-transparent bg-transparent hover:bg-sky-500 duration-200 delay-300 rounded-xl p-2"
+          />
+          <img
+            src="imgs/Link → b4.png.png"
+            alt="dropcam-logo"
+            class="border-transparent bg-transparent hover:bg-sky-400 duration-200 delay-300 rounded-xl p-2"
+          />
+          <img
+            src="imgs/Link → b5.png.png"
+            alt="logitech-logo"
+            class="border-transparent bg-transparent hover:bg-yellow-400 duration-200 delay-300 rounded-xl p-2"
+          />
+          <img
+            src="imgs/Link → b6.png.png"
+            alt="spotify-logo"
+            class="border-transparent bg-transparent hover:bg-green-600 duration-200 delay-300 rounded-xl p-2"
+          />
+        </div>
+      </div>
+    </section>
+
+
+    <!--7th section-->
+    <section class="pt-20 pb-40 max-w-[1920px] mx-auto bg-black">
+      <div class="flex flex-col justify-center items-center mx-5">
+        <p class="font-medium text-[40px] text-white">Best Properties</p>
+        <p class="text-[17px] text-white pt-2">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+        </p>
+      </div>
+
+      <div
+        class="w-full flex justify-center items-center px-4 sm:px-6 lg:px-10 max-w-[1400px] mx-auto"
+      >
+        <div
+          class="w-full grid grid-cols-1 lg:grid-cols-2 items-center gap-8 mt-10"
+        >
+          <div class="flex justify-center items-center mt-10">
+            <img
+              src="imgs/div.property-banner-inner.png"
+              alt="home-poster"
+              class="w-full max-w-[685px] h-[300px] md:h-[700px] bg-cover bg-center rounded-2xl"
+            />
+          </div>
+
+          <div class="flex flex-col justify-between gap-8 mt-10">
+            <div
+              style="
+                background-image: url('imgs/2\ →\ Figure\ →\ gallery1.jpg.png');
+              "
+              class="bg-no-repeat bg-cover bg-center w-full max-w-[685px] h-[250px] md:h-[330px] flex items-center justify-between rounded-2xl px-5"
+            >
+              <button
+                class="h-[46px] w-[70px] backdrop-blur-2xl rounded-full text-white text-3xl"
+              >
+                <
+              </button>
+              <button
+                class="h-[46px] w-[70px] backdrop-blur-2xl rounded-full text-white text-3xl"
+              >
+                >
+              </button>
+            </div>
+
+            <div class="flex flex-col md:flex-row gap-8">
+              <div
+                style="background-image: url('imgs/bg-video.jpg.png')"
+                class="flex justify-center items-center bg-no-repeat bg-cover h-[250px] md:h-[332px] w-full md:w-[326px] rounded-2xl"
+              >
+                <img
+                  src="imgs/Link (2).png"
+                  alt="video"
+                  class="h-[70px] w-[70px]"
+                />
+              </div>
+
+              <div
+                class="bg-[#E7C873] h-[250px] md:h-[332px] w-full md:w-[330px] rounded-2xl flex flex-col justify-between"
+              >
+                <div>
+                  <p class="font-medium text-[40px] pt-5 pl-5">280+</p>
+                  <p class="text-[19px] mt-2 pl-5">Properties</p>
+                  <p class="text-[15px] mt-3 px-5">
+                    Explore our wide variety of properties to find your dream
+                    home today.
+                  </p>
+                </div>
+                <div class="flex justify-end pr-5 pb-5">
+                  <img
+                    src="imgs/Link (3).png"
+                    alt="botton-logo"
+                    class="w-[51px] h-[51px]"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--8th section-->
+    <section class="max-w-[1920px] mx-auto bg-white pt-30">
+      <div class="font-roboto">
+        <div class="flex flex-col justify-center items-center mx-5">
+          <p class="font-medium text-[40px] text-center">
+            Meet Our Team Of Experts
+          </p>
+          <p class="text-[17px] text-center">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+          </p>
+        </div>
+        <div class="flex flex-wrap justify-center gap-[20px] mt-10 px-10">
+          
+          <!--1st person-->
+          <div class="flex flex-col mt-5">
+            <img
+              src="imgs/div.member-thumbnail-wrapper.png"
+              alt="1stman"
+              class="h-[200px] w-[200px] md:w-[300px] md:h-[350px]"
+            />
+            <p class="font-medium text-[21px] pl-3 mt-3">John Powell</p>
+            <p class="text-[15px] pl-3">Service Support</p>
+          </div>
+
+          <!--2nd person-->
+          <div class="flex flex-col mt-5">
+            <img
+              src="imgs/Link → 8-330x400.jpg.png"
+              alt="2ndman"
+              class="h-[200px] w-[200px] md:w-[300px] md:h-[350px] rounded-2xl"
+            />
+            <p class="font-medium text-[21px] pl-3 mt-3">Thomas Powell</p>
+            <p class="text-[15px] pl-3">Marketing</p>
+          </div>
+
+          <!--3rd person-->
+          <div class="flex flex-col mt-5">
+            <img
+              src="imgs/Link → 6-330x400.jpg.png"
+              alt="3rdman"
+              class="h-[200px] w-[200px] md:w-[300px] md:h-[350px] rounded-2xl"
+            />
+            <p class="font-medium text-[21px] pl-3 mt-3">Tom Wilson</p>
+            <p class="text-[15px] pl-3">Designer</p>
+          </div>
+
+          <!--4th person-->
+          <div class="flex flex-col mt-5">
+            <img
+              src="imgs/div.member-thumbnail-wrapper (1).png"
+              alt="4thman"
+              class="h-[200px] w-[200px] md:w-[300px] md:h-[350px]"
+            />
+            <p class="font-medium text-[21px] pl-3 mt-3">Samuel Palmer</p>
+            <p class="text-[15px] pl-3">Marketing</p>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="flex flex-col justify-center items-center mt-40 mx-5">
+          <p class="text-[40px] text-center font-medium">
+            Popular Real Estate Markets
+          </p>
+          <p class="text-[17px] text-center mt-4">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+          </p>
+        </div>
+        <!--buttons-->
+        <div
+          class="flex flex-wrap justify-center items-center mt-10 px-10 gap-5 max-w-[1920px] mx-auto pb-30"
+        >
+          <button
+            class="border font-medium bg-white hover:bg-amber-400 border-black w-[232px] h-[50px] text-[15px] rounded-full delay-300"
+          >
+            The Villages, FL real estate
+          </button>
+          <button
+            class="border font-medium bg-white hover:bg-amber-400 border-black w-[198px] h-[50px] text-[15px] rounded-full delay-300"
+          >
+            New York, Real estate
+          </button>
+          <button
+            class="border font-medium bg-white hover:bg-amber-400 border-black w-[204px] h-[50px] text-[15px] rounded-full delay-300"
+          >
+            Madera, CA real estate
+          </button>
+          <button
+            class="border font-medium bg-white hover:bg-amber-400 border-black w-[207px] h-[50px] text-[15px] rounded-full delay-300"
+          >
+            Fontana, CA real estate
+          </button>
+          <button
+            class="border font-medium bg-white hover:bg-amber-400 border-black w-[248px] h-[50px] text-[15px] rounded-full delay-300"
+          >
+            Moreno Valley, CA real estate
+          </button>
+          <button
+            class="border font-medium bg-white hover:bg-amber-400 border-black w-[190px] h-[50px] text-[15px] rounded-full delay-300"
+          >
+            Aurora, IL real estate
+          </button>
+          <button
+            class="border font-medium bg-white hover:bg-amber-400 border-black w-[193px] h-[50px] text-[15px] rounded-full delay-300"
+          >
+            Perris, CA real estate
+          </button>
+          <button
+            class="border font-medium bg-white hover:bg-amber-400 border-black w-[264px] h-[50px] text-[15px] rounded-full delay-300"
+          >
+            Minnesota Lake, MN real estate
+          </button>
+          <button
+            class="border font-medium bg-white hover:bg-amber-400 border-black w-[233px] h-[50px] text-[15px] rounded-full delay-300"
+          >
+            Woodbridge, VA real estate
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!--footer section-->
+    <footer class="w-full">
+      <div class="max-w-[1920px] mx-auto px-10 pt-20 bg-[#1F4B43]">
+        <div class="flex flex-col md:flex-row md:justify-between items-center">
+          <div class="mb-5 md:mb-0">
+            <img
+              src="imgs/Link → logo-white.svg.png"
+              alt="main-logo"
+              class="h-[56px] w-[200px]"
+            />
+          </div>
+          <div class="flex justify-center items-center gap-4 pr-15">
+            <p class="text-white text-[20px] font-medium">Follow Us</p>
+            <div class="flex justify-center md:justify-start gap-5">
+              
+              <a href="#"><img src="imgs/Symbol.png" alt="facebook" /></a>
+              <a href="#"><img src="imgs/Symbol (1).png" alt="twitter" /></a>
+              <a href="#"><img src="imgs/Symbol (2).png" alt="instagram" /></a>
+              <a href="#"><img src="imgs/Symbol (3).png" alt="linkedin" /></a>
+
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 gap-10 max-w-[1710px] mx-auto"
+        >
+          <div>
+            <p class="text-white opacity-40 text-[19px] font-medium">
+              Subscribe
+            </p>
+            <div class="flex mt-5">
+              <input
+                type="email"
+                placeholder="Your e-mail"
+                class="bg-transparent border-b border-white/10 text-white placeholder-white/60 outline-none w-full"
+              />
+              <button
+                class="ml-3 text-[15px] font-medium p-2 rounded-full text-white backdrop-blur bg-white/10 h-[42px] w-[118px]"
+              >
+                Send →
+              </button>
+            </div>
+            <p class="text-white text-[14px] mt-5">
+              Subscribe to our newsletter to receive our weekly feed.
+            </p>
+          </div>
+
+          <div>
+            <p class="text-white text-[19px] opacity-40">Discover</p>
+            <div class="mt-3 py-2 text-white text-[15px]">
+              <p>Miami</p>
+              <p>New York</p>
+              <p>Chicago</p>
+              <p>Florida</p>
+              <p>Los Angeles</p>
+              <p>San Diego</p>
+            </div>
+          </div>
+
+          <div>
+            <p class="text-white text-[19px] opacity-40">Quick Links</p>
+            <div class="mt-3 py-2 text-white text-[15px]">
+              <p>About</p>
+              <p>Contact</p>
+              <p>FAQ's</p>
+              <p>Blog</p>
+              <p>Pricing Plans</p>
+              <p>Privacy Policy</p>
+              <p>Terms & Conditions</p>
+            </div>
+          </div>
+
+          <div>
+            <p class="text-white text-[19px] opacity-40">Contact Us</p>
+            <div class="mt-3 py-2 text-white text-[15px]">
+              <p>hi@justhome.com</p>
+              <p>(123)456-7890</p>
+            </div>
+          </div>
+
+          <div>
+            <p class="text-white text-[19px] opacity-40">Our Address</p>
+            <div class="mt-3 py-2 text-white text-[15px]">
+              <p>99 Fifth Avenue, 3rd Floor</p>
+              <p>San Francisco, CA 1980</p>
+            </div>
+          </div>
+
+          <div>
+            <p class="text-white text-[19px] opacity-40">Get the app</p>
+            <div class="mt-4 py-3">
+              <button
+                class="flex items-center gap-4 w-[180px] h-[64px] px-3 py-2 rounded-2xl backdrop-blur bg-white/10"
+              >
+                <img src="imgs/SVG.png" alt="apple" class="w-[19px] h-[24px]" />
+                <div class="w-[1px] h-8 bg-white opacity-30"></div>
+                <div class="text-left">
+                  <p class="text-white text-[13px]">Download on the</p>
+                  <p class="text-white font-medium text-[16px]">Apple Store</p>
+                </div>
+              </button>
+
+              <button
+                class="flex items-center gap-4 w-[180px] mt-3 h-[64px] px-3 py-2 rounded-2xl backdrop-blur bg-white/10"
+              >
+                <img
+                  src="imgs/SVG (1).png"
+                  alt="google"
+                  class="w-[19px] h-[24px]"
+                />
+                <div class="w-[1px] h-8 bg-white opacity-30"></div>
+                <div class="text-left">
+                  <p class="text-white text-[13px]">Get it on</p>
+                  <p class="text-white font-medium text-[16px]">Google Play</p>
+                </div>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-16 pb-10 text-center">
+          <p class="text-white text-[15px]">Copyright © 2024. JustHome</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
